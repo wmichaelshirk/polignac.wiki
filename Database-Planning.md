@@ -9,18 +9,18 @@ the database will persist all necessary information to maintain the state of a g
 * let a user retrieve a history of the present game
 
 # Ouput Document:
-    `East deals`
-    `East:`
-    `♠ K 7`
-    `♡ Q J `
-`♢ J 8`
-`♣ K Q A T`
-
-`West:`
-`♠ A 9 8`
-`♡ K 9`
-`♢ K Q 9 `
-`♣ J 9`
+    `East deals
+    `East:
+    `♠ K 7
+    `♡ Q J 
+    `♢ J 8
+    `♣ K Q A T
+    
+    West:
+    ♠ A 9 8
+    ♡ K 9
+    ♢ K Q 9 
+    ♣ J 9
 
 `South:`
 `♠ Q J T`
